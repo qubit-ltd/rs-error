@@ -1,13 +1,12 @@
 [package]
 name = "qubit-error"
-version = "0.2.11"
+version = "0.3.0"
 edition = "2024"
-rust-version = "1.94"
+rust-version = "1.100.1"
 authors = ["Haixing Hu <starfish.hu@gmail.com>"]
 license = "Apache-2.0"
 repository = "https://github.com/qubit-ltd/rs-error"
 description = "Shared error handling helpers for Rust applications"
-homepage = "https://github.com/qubit-ltd/rs-error"
 documentation = "https://docs.rs/qubit-error"
 readme = "README.md"
 keywords = ["error", "result", "utility", "qubit"]
